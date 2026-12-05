@@ -1,34 +1,12 @@
 {
-  "schema": 1,
-  "created": "2026-10-03T00:19:05.238962+00:00",
-  "purpose": "Portable Esbirro development environment. A clean clone of neebles-custom must contain everything needed to recover this laboratory.",
-  "workspace": [
-    {
-      "name": "build_deps",
-      "archive": "portable/esbirro/snapshots/build_deps.tar.zst",
-      "sha256": "bc9a0964d15db85962f1499399ef004ae87e2a855f67130e9fd3406bb52a0abb",
-      "archive_bytes": 619083655,
-      "source_stats": {
-        "files": 795,
-        "directories": 152,
-        "symlinks": 2,
-        "bytes": 780146524
-      }
-    },
-    {
-      "name": "build_sysroot_6.8.2",
-      "archive": "portable/esbirro/snapshots/build_sysroot_6.8.2.tar.zst",
-      "sha256": "515fa2e586f2e4a395c24f1ec366fea2dbd2c1fee775e801d5e146b6ec0a41a1",
-      "archive_bytes": 617322267,
-      "source_stats": {
-        "files": 40201,
-        "directories": 5658,
-        "symlinks": 2081,
-        "bytes": 1745323071
-      }
-    }
+  "created": "2026-12-05T17:08:49.988642+00:00",
+  "deprecated_not_restored": [
+    "build_sysroot_6.8.2/work/neebles-boss/src/private_runtime.rs",
+    "build_sysroot_6.8.2/work/neebles-boss/client/shared/privateruntime.h"
   ],
   "downloads_archive": {
+    "archive": "portable/esbirro/archive/downloads-neebles.tar.zst",
+    "archive_bytes": 607689761,
     "entries": [
       "NEEBLES_BUILD_1.0.4_FINAL.docx",
       "NEEBLES_CUSTOM_1.0.3.docx",
@@ -435,12 +413,34 @@
       "neebles_uninstall_preferences_modal_audit.txt"
     ],
     "entry_count": 403,
-    "archive": "portable/esbirro/archive/downloads-neebles.tar.zst",
-    "sha256": "bfc718e1c437d273b89d49a8b5e8c523ecdc3c3acb0d3cc6e58f6c87443c0e11",
-    "archive_bytes": 607689761
+    "sha256": "bfc718e1c437d273b89d49a8b5e8c523ecdc3c3acb0d3cc6e58f6c87443c0e11"
   },
-  "deprecated_not_restored": [
-    "build_sysroot_6.8.2/work/neebles-boss/src/private_runtime.rs",
-    "build_sysroot_6.8.2/work/neebles-boss/client/shared/privateruntime.h"
+  "purpose": "Portable Esbirro development environment. A clean clone of neebles-custom must contain everything needed to recover this laboratory.",
+  "schema": 1,
+  "workspace": [
+    {
+      "archive": "portable/esbirro/snapshots/build_deps.tar.zst",
+      "archive_bytes": 485443324,
+      "name": "build_deps",
+      "sha256": "9face8140628fcb2493e56ba489b0ded58477d49f306fe082212f0379b6ddba6",
+      "source_stats": {
+        "bytes": 536540834,
+        "directories": 152,
+        "files": 791,
+        "symlinks": 2
+      }
+    },
+    {
+      "archive": "portable/esbirro/snapshots/build_sysroot_6.8.2.tar.zst",
+      "archive_bytes": 608800309,
+      "name": "build_sysroot_6.8.2",
+      "sha256": "f5b86290ab1a137f2a02337944de12e28f04a92b28f8bf0ab2c75577eec4984f",
+      "source_stats": {
+        "bytes": 1745403783,
+        "directories": 5658,
+        "files": 40198,
+        "symlinks": 2081
+      }
+    }
   ]
 }

@@ -487,6 +487,38 @@ A changed workspace with stale snapshot metadata is not a closed state.
 
 ---
 
+
+## Authenticated Debian acquisition (security maintenance)
+
+The portable `build_deps/apt-etc/sources.list` declares Debian trixie,
+trixie-updates and trixie-security (main), restricted to the certified Debian
+key fingerprints. Its accompanying keyring is part of the workspace snapshot.
+Never use `trusted=yes`, unauthenticated acquisition or host trust as a fallback.
+
+Use the versioned acquisition utility from an unprivileged account after
+restoring the workspace. It resolves the portable keyring into an explicit
+`Signed-By` path, refreshes signed indices in a private temporary directory,
+and checks exact package identities and SHA-256. It does not install packages,
+change the system APT database, or mutate the workspace.
+
+```bash
+python3 portable/esbirro/apt-authenticated.py libexpat1=2.9.0-1~deb13u1
+mkdir -p /tmp/esbirro-authenticated-debs
+python3 portable/esbirro/apt-authenticated.py --output /tmp/esbirro-authenticated-debs libexpat1=2.9.0-1~deb13u1
+```
+
+For another restored location, supply `--workspace /path/to/build_deps`.
+The output directory must already exist; existing DEBs are never overwritten.
+No output directory means verification only. Missing exact versions, changed
+keyring bytes, invalid signatures or ambiguous identities are explicit errors.
+A keyring or source-policy change requires a reviewed security update and a new
+portable seal. The binary APT caches are derived state, not release authority.
+Authenticated downloads are candidates only: workspace substitution, compilation
+certification and snapshot resealing remain separate required steps.
+
+
+---
+
 # Absolute construction law
 
 ```text
