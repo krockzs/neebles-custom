@@ -61,7 +61,7 @@
         "--depth",
         "1",
         "https://github.com/krockzs/neebles-connect.git",
-        "be0dc15a2ec21fdf5daa2d5cadc74c5bcb276539"
+        "1c600d0c83c7657c5d529a87c1b04e1577100d8d"
       ],
       "session": false,
       "execution": "foreground"
@@ -88,7 +88,7 @@
         "/work/modules/neebles-connect",
         "checkout",
         "--detach",
-        "be0dc15a2ec21fdf5daa2d5cadc74c5bcb276539"
+        "1c600d0c83c7657c5d529a87c1b04e1577100d8d"
       ],
       "session": false,
       "execution": "foreground"
